@@ -7,9 +7,9 @@
   * Plural suffix: கள்
   * Note: However, there are words which are plural by default without the plural suffix: பலர் “Many people”, சிலர் "Some people”.
 * **Cases:**
-  * Case markers: ஐ (ai), ஆல் (āl), ஓடு (Ōṭu), உடன் (uṭaṉ), கு (ku), இல் (il), இன் (iṉ), அது (atu), உடைய (uṭaiya), இடம் (iṭam)
+  * **Case markers**: ஐ (ai), ஆல் (āl), ஓடு (Ōṭu), உடன் (uṭaṉ), கு (ku), இல் (il), இன் (iṉ), அது (atu), உடைய (uṭaiya), இடம் (iṭam)
   * Note: Instead of ஒடு, ஓடு is considered as a marker [2]. 
-  * Case marking: 
+  * **Case marking**: 
   * 9 Cases are considered as shown in the modern text. Instrumental case in old classification is divided into instrumental and sociative case.
   * The cases and the markers handled in this version are shown below:
   * Nominative: null
@@ -23,4 +23,48 @@
   * Vocative: ஆ (ā), ஈ(ī)
 
   * Note: Ancient grammarians has listed 28 locative markers, however, the most common ones are used in this version.
+
+* **Paradigm**:
+  * The following features were used to create the noun paradigm based on [1]. However, some changes also have done. 
+  * Pronouns need to be added to the paradigm
+  * **கடா-பசு**: மடு,தெரு,பூ,குழு,உயிரணு,எண்ணுரு,கலைவிழா,கல்கத்தா,மது,வழு,வாயு,ரோஜா,கடா,பசு
+  * **எலி-நெய்**: புலி,காபி,சிறுமி,அங்காடி,கோழி,மொழி,வழி,பழி,இறைச்சி,பள்ளி,நாற்காலி,அரசி,யானை,பாடசாலை,    
+      பண்டகச்சாலை,படை, கோட்டை,கொட்டை,நடிகை,விடுமுறை,சந்தை,மந்தை,இலை,மலை,தலை,சாலை, 
+    பொய்,மெய்,வெண்ணெய்,ரொட்டி,கட்டி,சட்டி,பாட்டி,வேட்டி,தாடி,மாலை,தலை,பை,மை,கை,எலி,நெய்
+  * **ஈ**: ஈ, தீ,பீ,தேனீ
+  * **நாய் - கால்**: பாய்,சேய்,நோய்,காய்,பேய்,தாய்,வாய்,கால்வாய்,கண்மாய்,தேங்காய்,ரூபாய்,நாய்
+    கால்,போர்,தேர்,வேர்,நடிகர்,மாணவர்,கணவர்,மனிதர்,முகாம்,கால்,பால்,கோயில்,சேவல்,  
+    தோல்,நூல்,மீன்,பையன்,வான்,மான்,தேன்,தோள்,தேள்,வாள்,செவிள்,தாள்,ஆண்,இதழ் 
+  * **பலர்**: பலர், சிலர்,மக்கள்,குடிமக்கள்,பொதுமக்கள்
+  * **காடு**: காடு, தகடு ,உதடு,நாடு,ஏடு,ஐயப்பாடு,தொடுகோடு,பாகுபாடு,மாடு
+  * **வண்டு**: காசு,கதவு,கடுகு,உணவு,கிழங்கு,பந்து,கொத்து,வெண்ணிலவு,கள்ளு,எள்ளு,கொள்ளு,இருட்டு,தகராறு,தொண்டு
+  * **ஆறு**: வயிறு,கயிறு,பயறு,வழக்காறு,ஆறு
+  * **கண்**: கண், எண்,மண்,விண்,புண்,பெண்
+  * **பொன்**: பொன்
+  * **மாணவன்**: மாணவன், மனிதன்,கணவன்,நடிகன்,அரசன்
+  * **புல்**: புல், பல்,கல்,வில்,சொல்,நெல்
+  * **முள்**: முள்
+  * **நாள்**: நாள், ஆள்,சித்தாள்,பொருள்
+  * **மரம்**: மரம்,குணம்,பழம்,கோலம்,மதம்,மாதம்,நகரம்,கட்டிடம்,புத்தகம்,சிங்கம்,குடும்பம்,மாநிலம்,கூட்டம்,நூலகம்
+  * **சுவர்**: சுவர், மதிற்சுவர்
+  * Note: Not sure whether the following can be considered as noun classes though it is considered so.
+   * **பல**: பல, சில,பிற,பின்வருவன,ஆகிய,பெரும்பாலான,போன்ற,மற்ற
+   * **எல்லாம்**: எல்லாம்
+
+* **To-do**:
+  * Add a guesser to process similar words
+  * Sort-out the issues with the following words: வாய்ோடு, வான்ோடு, வேர்ோடு, காய்ோடு, பொதுமக்கள்ோடு, பலர்ோடு, ணோடு, ணுக்கு, ணால், ணை
+  * Pronouns need to be added
+  * Collect more words, classify and add to these paradigm
+
+* **How to use**:
+  * In Linux:
+  * Install foma through the package manager or via https://fomafst.github.io/
+  * Enter the  following command to find the analysis of a random word:
+  * echo "<word-here>" | flookup tamil-noun.fst
+
+* **References**
+  * Rajendran, S., 2012. Preliminaries To The Preparation Of A Spell And Grammar Checker For TamiL. Upoaded in academia. edu and Reseach Gate.
+  * அடிப்படைத் தமிழ் இலக்கணம்
+  
 
