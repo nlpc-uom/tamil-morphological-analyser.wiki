@@ -1,6 +1,6 @@
 # Welcome to the tamil-morphological-analyser wiki!
 ## Noun morphology:
-* Scope: Plurals and Cases
+* **Scope**: Plurals and Cases
 * **Approach**: Paradigmatic and Rule-based.
   * Structure of a Nominal complex: Noun + (Plural suffix) + (Case suffix)
   * Note: Followed by this basic structure, there can be postpositional suffixes. This part is not included in this version
