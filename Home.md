@@ -1,4 +1,5 @@
-# Welcome to the tamil-morphological-analyser wiki!
+# Welcome to the Tamil morphological analyser and synthesizer
+
 ## Noun morphology:
 * **Scope**: Plurals and Cases
 * **Approach**: Paradigmatic and Rule-based.
