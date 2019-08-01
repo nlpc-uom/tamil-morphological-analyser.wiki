@@ -9,7 +9,7 @@
   * Note: However, there are words which are plural by default without the plural suffix: பலர் “Many people”, சிலர் "Some people”.
 * **Cases:**
   * **Case markers**: ஐ (ai), ஆல் (āl), ஓடு (Ōṭu), உடன் (uṭaṉ), கு (ku), இல் (il), இன் (iṉ), அது (atu), உடைய (uṭaiya), இடம் (iṭam)
-  * Note: Instead of ஒடு, ஓடு is considered as a marker [2]. 
+  * Note: Instead of ஒடு, ஓடு is considered as a marker . 
   * **Case marking**: 
   * 9 Cases are considered as shown in the modern text. Instrumental case in old classification is divided into instrumental and sociative case.
   * The cases and the markers handled in this version are shown below:
@@ -26,7 +26,7 @@
   * Note: Ancient grammarians has listed 28 locative markers, however, the most common ones are used in this version.
 
 * **Paradigm**:
-  * The following features were used to create the noun paradigm based on [1]. However, some changes also have done. 
+  * The following features were used to create the noun paradigm based on the literature. However, some changes also have done. 
   * Pronouns need to be added to the paradigm
 
   | Class | Plural marker | Case markers |
@@ -85,8 +85,33 @@
   * Enter the  following command to find the analysis of a random word:
   * echo "<word-here>" | flookup tamil-noun.fst
 
+* Cite
+  If you use or refer this tool, you can use the following citations for attribution:
+
+  @INPROCEEDINGS{8736139,
+  author={K. {Sarveswaran} and G. {Dias} and M. {Butt}},
+  booktitle={2018 3rd International Conference on Information Technology Research (ICITR)},
+  title={ThamizhiFST: A Morphological Analyser and Generator for Tamil Verbs},
+  year={2018},
+  volume={},
+  number={},
+  pages={1-6},
+  doi={10.1109/ICITR.2018.8736139},
+  month={Dec}}
+
+  @proceedings{ws-2013-international-finite,
+    title = "Proceedings of the 11th International Conference on Finite State Methods and Natural Language Processing",
+    author = "Sarveswaran, K",
+    month = September,
+    year = "2019",
+    address = "Dresden, Germany",
+    publisher = "Association for Computational Linguistics"
+}
+
 * **References**
   * Rajendran, S., 2012. Preliminaries To The Preparation Of A Spell And Grammar Checker For TamiL. Upoaded in academia. edu and Reseach Gate.
   * அடிப்படைத் தமிழ் இலக்கணம்
+  * https://fomafst.github.io/
+
   
 
