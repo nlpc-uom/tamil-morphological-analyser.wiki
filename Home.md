@@ -48,9 +48,6 @@
   | மரம் | ங்கள் | த்தை, த்தால், த்துக்கு, த்தோடு |
   | சுவர் | கள் | ற்றை, ற்றால், ற்றுக்கு, ற்றோடு |
 
-   * Note: Not sure whether the following can be considered as noun classes though it is considered so.
-   * **பல**: பல, சில,பிற,பின்வருவன,ஆகிய,பெரும்பாலான,போன்ற,மற்ற
-   * **எல்லாம்**: எல்லாம்
 
 * **To-do**:
   * Add a guesser to process similar words
@@ -58,13 +55,18 @@
   * Pronouns need to be added
   * Collect more words, classify and add to these paradigm
 
+
+   * Note: Not sure whether the following can be considered as noun classes though it is considered so.
+   * **பல**: பல, சில,பிற,பின்வருவன,ஆகிய,பெரும்பாலான,போன்ற,மற்ற
+   * **எல்லாம்**: எல்லாம்
+
 * **How to use**:
   * In Linux:
   * Install foma through the package manager or via https://fomafst.github.io/
   * Enter the  following command to find the analysis of a random word:
   * echo "<word-here>" | flookup tamil-noun.fst
 
-* Cite
+* **Cite**
   If you use or refer this tool, you can use the following citations for attribution:
 
   @INPROCEEDINGS{8736139,
