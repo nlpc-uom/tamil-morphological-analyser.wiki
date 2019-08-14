@@ -52,9 +52,6 @@
 * **To-do**:
   * Add a guesser to process similar words
   * Sort-out the issues with the following words: வாய்ோடு, வான்ோடு, வேர்ோடு, காய்ோடு, பொதுமக்கள்ோடு, பலர்ோடு, ணோடு, ணுக்கு, ணால், ணை
-  * Pronouns need to be added
-  * Collect more words, classify and add to these paradigm
-
 
    * Note: Not sure whether the following can be considered as noun classes though it is considered so.
    * **பல**: பல, சில,பிற,பின்வருவன,ஆகிய,பெரும்பாலான,போன்ற,மற்ற
