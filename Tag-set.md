@@ -31,6 +31,7 @@
  | | | 
  | pssd| Possessive| 
  | | | 
- | incl| | 
- | excl| | 
+ | incl|Inclusive| 
+ | excl|Exclusive| 
+ | refl|Reflexive|
  
