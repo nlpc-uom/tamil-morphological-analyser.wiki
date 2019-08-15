@@ -1,6 +1,5 @@
 |Tag| Description |
 |---|-------------|
-| Tag | Description|
 | pro|Pronoun | 
  | dem| Demonstrative pronoun| 
  | | | 
